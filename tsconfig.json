@@ -1,6 +1,7 @@
 {
   "compilerOptions": {
     
+    // es5は非推奨になったのでsandbox-tsと同じ設定値に変更
     //"target": "es5",
     //"target": "es2015",
     "target": "es2020",
@@ -18,10 +19,13 @@
     "forceConsistentCasingInFileNames": true,
     "noFallthroughCasesInSwitch": true,
     
-    //"module": "esnext",
+    // "moduleResolution": "nodenext"に変えたところエラーになったので、sandbox-tsと同じ設定値に変更
+    // "module": "esnext",
     "module": "nodenext",
 
-    //"moduleResolution": "node",
+    // オプション 'moduleResolution=node10' は非推奨であり、TypeScript 7.0 で機能しなくなります。compilerOption '"ignoreDeprecations": "6.0"' を指定して、このエラーを無音にします。
+    // sandbox-tsと同じ設定値に変更
+    // "moduleResolution": "node"
     "moduleResolution": "nodenext",
     
     "resolveJsonModule": true,
